@@ -75,7 +75,7 @@ docker run --rm -v $(pwd):/app mlops-task
     "rows_processed": 10000,
     "metric": "signal_rate",
     "value": 0.4989,
-    "latency_ms": 27,
+    "latency_ms": 54,
     "seed": 42,
     "status": "success"
 }
@@ -89,7 +89,7 @@ docker run --rm -v $(pwd):/app mlops-task
     "rows_processed": 0,
     "metric": "signal_rate",
     "value": null,
-    "latency_ms": 15,
+    "latency_ms": 35,
     "seed": null,
     "status": "error",
     "error_message": "Window must be a positive integer"
