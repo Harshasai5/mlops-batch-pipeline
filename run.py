@@ -9,7 +9,7 @@ import sys
 import os
 
 
-# ---------------- CLI ----------------
+#CLI
 def parse_args():
     parser = argparse.ArgumentParser()
     parser.add_argument('--input', required=True)
@@ -19,7 +19,7 @@ def parse_args():
     return parser.parse_args()
 
 
-# ---------------- LOGGING ----------------
+# LOGGING
 def setup_logging(log_file):
     logging.basicConfig(
         filename=log_file,
@@ -28,7 +28,7 @@ def setup_logging(log_file):
     )
 
 
-# ---------------- CONFIG ----------------
+# CONFIG
 def load_config(config_path):
     try:
         with open(config_path, 'r') as f:
@@ -49,7 +49,7 @@ def validate_config(config):
         raise Exception("Window must be a positive integer")
 
 
-# ---------------- DATA ----------------
+# DATA LOADING & VALIDATING
 def load_data(input_path):
     try:
         df = pd.read_csv(input_path, header=None)
@@ -72,9 +72,9 @@ def validate_data(df):
         raise Exception("'close' column is empty or invalid")
 
 
-# ---------------- LOGIC ----------------
+# LOGIC
 def compute_signals(df, window):
-    df['rolling_mean'] = df['close'].rolling(window=window).mean()
+    df['rolling_mean'] = df['close'].rolling(window=window).mean() #rolling_mean
     df['signal'] = np.where(df['close'] > df['rolling_mean'], 1, 0)
     return df
 
@@ -95,7 +95,7 @@ def compute_metrics(df, config, start_time):
     }
 
 
-# ---------------- MAIN ----------------
+# MAIN
 def main():
     start_time = time.time()
     args = parse_args()
