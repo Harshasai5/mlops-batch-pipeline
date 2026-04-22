@@ -1,0 +1,8 @@
+2026-04-22 12:06:38,744 - INFO - 🚀 Starting pipeline
+2026-04-22 12:06:38,749 - INFO - ⚙️ Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-22 12:06:38,789 - INFO - 📂 Data loaded with 10000 rows
+2026-04-22 12:06:38,790 - INFO - 🔍 Data validation successful
+2026-04-22 12:06:38,792 - INFO - 📊 Signals computed
+2026-04-22 12:06:38,793 - INFO - 📈 Metrics computed: 0.4989
+2026-04-22 12:06:38,799 - INFO - 💾 Metrics saved successfully
+2026-04-22 12:06:38,799 - INFO - ✅ Pipeline completed
